@@ -1,0 +1,34 @@
+=== ls -la ~ ===
+total 8
+dr-xr-xr-x 6 hp hp  140 Dec  8 06:23 .
+dr-xr-xr-x 3 hp hp   60 Dec  8 06:23 ..
+dr-xr-xr-x 3 hp hp   60 Dec  8 06:23 .antigravity-server
+drwxr-x--- 4 hp hp 4096 Oct  7 07:29 .cache
+drwxrwxrwx 2 hp hp   40 Dec  8 06:23 .config
+dr-xr-xr-x 4 hp hp   80 Dec  8 06:23 .gemini
+-rw-r--r-- 1 hp hp   89 Nov 23 17:20 .gitconfig
+
+=== ps aux | head -10 ===
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+hp             1  108  3.2 2381968 126964 pts/2  Sl   06:23   0:00 /home/hp/.antigravity-server/bin/2.39.0/language_server
+hp            25  0.0  0.0   4952  3824 pts/4    Ss+  06:23   0:00 bash -c {   echo "=== ls -la ~ ==="   ls -la ~   echo ""   echo "=== ps aux | head -10 ==="   ps aux | head -10   echo ""   echo "=== df -h ==="   df -h   echo ""   echo "=== free -h ==="   free -h } > Linux/commands_output.txt && git add .gitignore && git commit -m "chore: add .gitignore for Python and environment files" && git add Linux/ && git commit -m "docs: add system profile and Linux command outputs"
+hp            27 33.3  0.1   7164  4492 pts/4    R+   06:23   0:00 ps aux
+hp            28  0.0  0.2  16308  7812 pts/4    S+   06:23   0:00 head -10
+
+=== df -h ===
+Filesystem      Size  Used Avail Use% Mounted on
+                1.9G     0  1.9G   0% /
+                1.9G     0  1.9G   0% /dev/shm
+/dev/sdd       1007G  2.3G  954G   1% /etc
+                1.9G  4.0K  1.9G   1% /var/mail
+C:\             214G  145G   69G  68% /mnt/c/Users/hp/Desktop/DeveloperPortfolio
+none            1.9G  4.0K  1.9G   1% /mnt/wsl/resolv.conf
+tmpfs           1.9G     0  1.9G   0% /tmp
+drivers         214G  145G   69G  68% /usr/lib/wsl/drivers
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.33.2-microsoft-standard-WSL2
+
+=== free -h ===
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       713Mi       2.8Gi       3.4Mi       360Mi       3.0Gi
+Swap:          1.0Gi          0B       1.0Gi
