@@ -1,0 +1,107 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 6168 >>
+stream
+BT /F2 21.00 Tf 0.080 0.140 0.300 rg 1 0 0 1 46.00 796.00 Tm (AAYUSH PRASAD) Tj ET
+BT /F1 10.20 Tf 0.250 0.300 0.380 rg 1 0 0 1 46.00 779.00 Tm (B.Tech Computer Science & Engineering \(AI & ML\) | Batch 2026 | Roll No: 2601730344) Tj ET
+BT /F1 9.30 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 764.00 Tm (Email: aprasad0827@gmail.com   |   GitHub: ) Tj ET
+BT /F1 9.30 Tf 0.110 0.310 0.650 rg 1 0 0 1 245.95 764.00 Tm (github.com/aprasad0827-maker) Tj ET
+BT /F1 9.30 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 750.50 Tm (LinkedIn: ) Tj ET
+BT /F1 9.30 Tf 0.110 0.310 0.650 rg 1 0 0 1 92.50 750.50 Tm (linkedin.com/in/aayush-prasad-073249432) Tj ET
+q 0.120 0.230 0.540 RG 1.40 w 46.00 740.50 m 549.00 740.50 l S Q
+BT /F2 11.00 Tf 0.120 0.230 0.540 rg 1 0 0 1 46.00 720.50 Tm (PROFILE SUMMARY) Tj ET
+q 0.120 0.230 0.540 RG 1.00 w 46.00 715.50 m 549.00 715.50 l S Q
+BT /F1 9.80 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 701.50 Tm (First-year B.Tech Artificial Intelligence & Machine Learning student at KR Mangalam University) Tj ET
+BT /F1 9.80 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 688.00 Tm (building strong foundations in Linux systems, shell automation, Git workflows, REST APIs, and Python) Tj ET
+BT /F1 9.80 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 674.50 Tm (programming. Passionate about clean engineering practices and applied AI/ML systems.) Tj ET
+BT /F2 11.00 Tf 0.120 0.230 0.540 rg 1 0 0 1 46.00 651.00 Tm (EDUCATION) Tj ET
+q 0.120 0.230 0.540 RG 1.00 w 46.00 646.00 m 549.00 646.00 l S Q
+BT /F2 10.40 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 632.00 Tm (KR Mangalam University) Tj ET
+BT /F2 9.60 Tf 0.300 0.350 0.420 rg 1 0 0 1 439.00 632.00 Tm (2026 - Present) Tj ET
+BT /F1 9.70 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 618.50 Tm (Bachelor of Technology \(B.Tech\) in Artificial Intelligence & Machine Learning \(First Year\)) Tj ET
+BT /F1 9.20 Tf 0.300 0.350 0.420 rg 1 0 0 1 46.00 605.50 Tm (Relevant Coursework: Linux & Shell Scripting, Version Control \(Git/GitHub\), Binary Systems, Python Fundamentals) Tj ET
+BT /F2 11.00 Tf 0.120 0.230 0.540 rg 1 0 0 1 46.00 583.50 Tm (TECHNICAL SKILLS) Tj ET
+q 0.120 0.230 0.540 RG 1.00 w 46.00 578.50 m 549.00 578.50 l S Q
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 564.50 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 564.50 Tm (Programming & Scripting: Python, Bash Shell Scripting, HTML5, CSS3, SQL \(Learning\)) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 551.30 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 551.30 Tm (Systems & Developer Tools: Ubuntu Linux \(WSL2\), Git, GitHub, GitHub Pages, curl, jq, Markdown) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 538.10 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 538.10 Tm (Core Competencies: System Profiling \(lscpu, free, lsblk, df, ps\), REST API Consumption, JSON Parsing) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 524.90 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 524.90 Tm (AI & Data Focus \(Track\): Foundations for Data Structures, NumPy/Pandas, and Machine Learning) Tj ET
+BT /F2 11.00 Tf 0.120 0.230 0.540 rg 1 0 0 1 46.00 501.70 Tm (PROJECTS) Tj ET
+q 0.120 0.230 0.540 RG 1.00 w 46.00 496.70 m 549.00 496.70 l S Q
+BT /F2 10.40 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 482.70 Tm (DeveloperPortfolio ? Beginner Developer Ecosystem Capstone) Tj ET
+BT /F2 9.30 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 469.20 Tm (Repository: ) Tj ET
+BT /F1 9.30 Tf 0.110 0.310 0.650 rg 1 0 0 1 106.26 469.20 Tm (https://github.com/aprasad0827-maker/DeveloperPortfolio) Tj ET
+BT /F2 9.30 Tf 0.120 0.140 0.180 rg 1 0 0 1 46.00 455.70 Tm (Live Site: ) Tj ET
+BT /F1 9.30 Tf 0.110 0.310 0.650 rg 1 0 0 1 101.24 455.70 Tm (https://aprasad0827-maker.github.io/DeveloperPortfolio) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 441.20 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 441.20 Tm (Linux System Profiling: Documented hardware specs \(Intel i5-1035G1, RAM, storage, Ubuntu 26.04) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 428.00 Tm (kernel\), captured live OS diagnostics, and solved manual decimal-binary conversions.) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 414.80 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 414.80 Tm (Bash Automation Scripts: Engineered executable sysinfo.sh \(CPU, memory, top 3 CPU processes report\)) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 401.60 Tm (and backup.sh \(CLI validation, timestamped tar.gz archives, and structured backup logging\).) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 388.40 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 388.40 Tm (REST API & GitHub Workflow: Fetched and filtered live GitHub and JSONPlaceholder API responses using) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 375.20 Tm (curl and jq, following Conventional Commits across modular repository directories.) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 362.00 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 362.00 Tm (Web Portfolio & Career Roadmap: Designed and deployed a responsive GitHub Pages portfolio site) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 348.80 Tm (alongside a multi-semester AIML learning roadmap.) Tj ET
+BT /F2 11.00 Tf 0.120 0.230 0.540 rg 1 0 0 1 46.00 325.60 Tm (CERTIFICATIONS & CAREER ROADMAP) Tj ET
+q 0.120 0.230 0.540 RG 1.00 w 46.00 320.60 m 549.00 320.60 l S Q
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 306.60 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 306.60 Tm (Target Certification \(Semester 2\): Microsoft Certified: Azure AI Fundamentals \(AI-900\) ? building) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 293.40 Tm (cloud AI and foundational machine learning fluency.) Tj ET
+BT /F2 9.60 Tf 0.120 0.230 0.540 rg 1 0 0 1 52.00 280.20 Tm (-) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 280.20 Tm (Upcoming Focus: Data Structures & Algorithms \(Python/C++\), SQL Databases, and Specialization in AI/ML) Tj ET
+BT /F1 9.60 Tf 0.120 0.140 0.180 rg 1 0 0 1 62.00 267.00 Tm (& Data Science from Semester 3 onwards.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Link /Rect [245.95 762.00 376.15 774.30] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/aprasad0827-maker) >> >>
+endobj
+8 0 obj
+<< /Type /Annot /Subtype /Link /Rect [92.50 748.50 273.85 760.80] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://www.linkedin.com/in/aayush-prasad-073249432) >> >>
+endobj
+9 0 obj
+<< /Type /Annot /Subtype /Link /Rect [106.26 467.20 362.01 479.50] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://github.com/aprasad0827-maker/DeveloperPortfolio) >> >>
+endobj
+10 0 obj
+<< /Type /Annot /Subtype /Link /Rect [101.24 453.70 352.34 466.00] /Border [0 0 0] /A << /Type /Action /S /URI /URI (https://aprasad0827-maker.github.io/DeveloperPortfolio) >> >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000292 00000 n 
+0000000362 00000 n 
+0000000437 00000 n 
+0000006657 00000 n 
+0000006833 00000 n 
+0000007023 00000 n 
+0000007218 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+7413
+%%EOF
