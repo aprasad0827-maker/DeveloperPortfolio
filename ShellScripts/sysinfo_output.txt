@@ -1,0 +1,20 @@
+========================================================================
+System Info Report | Aayush Prasad (Roll No: 2601730344) | 2026-12-08 06:25:08 UTC
+========================================================================
+
+CPU Information:
+  Model : Intel(R) Core(TM) i5-1035G1 CPU @ 1.00GHz
+  Cores : 8
+
+Memory Usage:
+  Total : 3.7Gi
+  Used  : 748Mi
+
+Top 3 Processes by CPU Usage:
+  PID      COMMAND                      %CPU     %MEM
+  41       awk                          100%     0.1%
+  39       sort                         100%     0.1%
+  40       head                        66.6%     0.2%
+
+========================================================================
+Report generated successfully.
